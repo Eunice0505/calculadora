@@ -1,0 +1,19 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: darkblue;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.conteiner{
+    background-color: darkred;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 4px rgba(red, green, blue, alpha);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}

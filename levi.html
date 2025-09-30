@@ -1,0 +1,24 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CALCULADORA</title>
+    <link rel="stylesheet" href="Eren.css">
+</head>
+<body>
+    <div class="conteiner">
+        <h2>CALCULADORA</h2>
+        <input type="number" id="num1" placeholder="numero1">
+        <input type="number" id="num2" placeholder="numero2">
+        <select id="operacion">
+            <option value="sumar">suma</option>
+            <option value="restar">resta</option>
+            <option value="multlipicacion">multlipicar</option>
+            <option value="divicion">dividir</option>
+        </select>
+        <button onclick="calcular()">calcular</button>
+        <p>resultado: <samp id="resultado"></samp></p>
+    </div>
+    <script src="mikasa.js"></script>
+</body>
+</html>
